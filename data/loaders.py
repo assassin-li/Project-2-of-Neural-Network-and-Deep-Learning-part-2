@@ -16,8 +16,8 @@ class PartialDataset(Dataset):
         self.dataset = dataset
         self.n_items = n_items
 
-    def __getitem__(self):
-        return self.dataset.__getitem__()
+    def __getitem__(self, index):
+        return self.dataset.__getitem__(index)
 
     def __len__(self):
         return min(self.n_items, len(self.dataset))

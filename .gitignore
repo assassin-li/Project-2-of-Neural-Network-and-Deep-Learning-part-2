@@ -1,0 +1,14 @@
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.tex
+*.pdf
+*.png
+
+data/__pycache__/
+*.md
+__pycache__/
+reports/
